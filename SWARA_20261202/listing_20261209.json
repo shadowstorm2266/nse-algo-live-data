@@ -1,0 +1,21 @@
+{
+ "issue_id": "SWARA_20261202",
+ "listing_date": "2026-12-09",
+ "session_date": "2026-12-09",
+ "match": "symbol",
+ "symbol": "SWARA",
+ "series": "EQ",
+ "isin": "INE1CDT01026",
+ "open": 112.1,
+ "high": 116.0,
+ "low": 105.22,
+ "close": 107.27,
+ "prev_close": 111.0,
+ "price_band": [
+  105.0,
+  111.0
+ ],
+ "bhavcopy": "BhavCopy_NSE_CM_0_0_0_20261209_F_0000.csv.zip",
+ "bhavcopy_sha256": "aea91014301f689b99dc1b0001741c418d309ca625fbad19eb40d56ea02f5f3e",
+ "recorded_at": "2026-12-09T19:30:25.194530+05:30"
+}

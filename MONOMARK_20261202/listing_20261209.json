@@ -1,0 +1,21 @@
+{
+ "issue_id": "MONOMARK_20261202",
+ "listing_date": "2026-12-09",
+ "session_date": "2026-12-09",
+ "match": "symbol",
+ "symbol": "MONOMARK",
+ "series": "BE",
+ "isin": "INE1WHW01011",
+ "open": 77.0,
+ "high": 80.85,
+ "low": 76.9,
+ "close": 80.85,
+ "prev_close": 65.0,
+ "price_band": [
+  60.0,
+  65.0
+ ],
+ "bhavcopy": "BhavCopy_NSE_CM_0_0_0_20261209_F_0000.csv.zip",
+ "bhavcopy_sha256": "aea91014301f689b99dc1b0001741c418d309ca625fbad19eb40d56ea02f5f3e",
+ "recorded_at": "2026-12-09T19:30:24.145854+05:30"
+}
