@@ -1,0 +1,21 @@
+{
+ "issue_id": "TRAVELPLUS_20261204",
+ "listing_date": "2026-12-11",
+ "session_date": "2026-12-11",
+ "match": "symbol",
+ "symbol": "TRAVELPLUS",
+ "series": "EQ",
+ "isin": "INE077301021",
+ "open": 173.9,
+ "high": 174.89,
+ "low": 142.2,
+ "close": 169.09,
+ "prev_close": 175.0,
+ "price_band": [
+  166.0,
+  175.0
+ ],
+ "bhavcopy": "BhavCopy_NSE_CM_0_0_0_20261211_F_0000.csv.zip",
+ "bhavcopy_sha256": "563078caadcc1ac311e12255c3f67e21085b52fa9ffc6c07c1ccf24722a188f4",
+ "recorded_at": "2026-12-11T19:30:28.822995+05:30"
+}
