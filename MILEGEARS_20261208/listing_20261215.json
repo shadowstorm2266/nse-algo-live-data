@@ -1,0 +1,21 @@
+{
+ "issue_id": "MILEGEARS_20261208",
+ "listing_date": "2026-12-15",
+ "session_date": "2026-12-15",
+ "match": "symbol",
+ "symbol": "MILEGEARS",
+ "series": "EQ",
+ "isin": "INE1V5E01021",
+ "open": 227.0,
+ "high": 238.77,
+ "low": 222.0,
+ "close": 230.48,
+ "prev_close": 222.0,
+ "price_band": [
+  211.0,
+  222.0
+ ],
+ "bhavcopy": "BhavCopy_NSE_CM_0_0_0_20261215_F_0000.csv.zip",
+ "bhavcopy_sha256": "6e81fc78cb52d325279e9b60a94e73b168f5961066afadba5b2be2b98e407bed",
+ "recorded_at": "2026-12-15T19:30:21.630164+05:30"
+}

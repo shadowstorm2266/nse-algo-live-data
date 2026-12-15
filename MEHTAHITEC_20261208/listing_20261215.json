@@ -1,0 +1,21 @@
+{
+ "issue_id": "MEHTAHITEC_20261208",
+ "listing_date": "2026-12-15",
+ "session_date": "2026-12-15",
+ "match": "symbol",
+ "symbol": "MEHTAHITEC",
+ "series": "BE",
+ "isin": "INE1FZX01016",
+ "open": 270.0,
+ "high": 275.0,
+ "low": 257.75,
+ "close": 268.9,
+ "prev_close": 240.0,
+ "price_band": [
+  225.0,
+  240.0
+ ],
+ "bhavcopy": "BhavCopy_NSE_CM_0_0_0_20261215_F_0000.csv.zip",
+ "bhavcopy_sha256": "6e81fc78cb52d325279e9b60a94e73b168f5961066afadba5b2be2b98e407bed",
+ "recorded_at": "2026-12-15T19:30:14.239216+05:30"
+}
