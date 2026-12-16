@@ -1,0 +1,21 @@
+{
+ "issue_id": "INCRDFIN_20261209",
+ "listing_date": "2026-12-16",
+ "session_date": "2026-12-16",
+ "match": "symbol",
+ "symbol": "INCRDFIN",
+ "series": "EQ",
+ "isin": "INE732W01014",
+ "open": 129.8,
+ "high": 146.25,
+ "low": 127.0,
+ "close": 141.09,
+ "prev_close": 130.0,
+ "price_band": [
+  123.0,
+  130.0
+ ],
+ "bhavcopy": "BhavCopy_NSE_CM_0_0_0_20261216_F_0000.csv.zip",
+ "bhavcopy_sha256": "d2185b610a39f4ca1c5aeb6033b68610a16d6af9ba55c6d6f7e29ec7b526e0e4",
+ "recorded_at": "2026-12-16T19:30:20.555619+05:30"
+}
