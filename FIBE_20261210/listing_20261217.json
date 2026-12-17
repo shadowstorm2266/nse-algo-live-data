@@ -1,0 +1,21 @@
+{
+ "issue_id": "FIBE_20261210",
+ "listing_date": "2026-12-17",
+ "session_date": "2026-12-17",
+ "match": "symbol",
+ "symbol": "FIBE",
+ "series": "EQ",
+ "isin": "INE563X01029",
+ "open": 177.95,
+ "high": 195.0,
+ "low": 176.59,
+ "close": 193.24,
+ "prev_close": 179.0,
+ "price_band": [
+  170.0,
+  179.0
+ ],
+ "bhavcopy": "BhavCopy_NSE_CM_0_0_0_20261217_F_0000.csv.zip",
+ "bhavcopy_sha256": "b9405960c18a10d0a271023b1d9613bc3ef495a2cedf5f9aa35bc0ad9cb776d3",
+ "recorded_at": "2026-12-17T19:30:17.478678+05:30"
+}
