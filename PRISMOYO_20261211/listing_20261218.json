@@ -1,0 +1,21 @@
+{
+ "issue_id": "PRISMOYO_20261211",
+ "listing_date": "2026-12-18",
+ "session_date": "2026-12-18",
+ "match": "symbol",
+ "symbol": "PRISMOYO",
+ "series": "EQ",
+ "isin": "INE561T01021",
+ "open": 13.5,
+ "high": 16.2,
+ "low": 13.5,
+ "close": 14.68,
+ "prev_close": 13.0,
+ "price_band": [
+  12.0,
+  13.0
+ ],
+ "bhavcopy": "BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip",
+ "bhavcopy_sha256": "b0e849d3e139a776f24a950f6885b50b05e2f205a143d2a5282881aec1a43d5f",
+ "recorded_at": "2026-12-18T19:30:23.407616+05:30"
+}

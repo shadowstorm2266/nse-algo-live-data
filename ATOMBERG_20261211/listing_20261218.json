@@ -1,0 +1,21 @@
+{
+ "issue_id": "ATOMBERG_20261211",
+ "listing_date": "2026-12-18",
+ "session_date": "2026-12-18",
+ "match": "symbol",
+ "symbol": "ATOMBERG",
+ "series": "EQ",
+ "isin": "INE0PF101013",
+ "open": 166.0,
+ "high": 189.3,
+ "low": 166.0,
+ "close": 178.07,
+ "prev_close": 127.0,
+ "price_band": [
+  120.0,
+  127.0
+ ],
+ "bhavcopy": "BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip",
+ "bhavcopy_sha256": "b0e849d3e139a776f24a950f6885b50b05e2f205a143d2a5282881aec1a43d5f",
+ "recorded_at": "2026-12-18T19:30:22.269396+05:30"
+}
