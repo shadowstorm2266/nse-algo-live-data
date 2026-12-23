@@ -1,0 +1,21 @@
+{
+ "issue_id": "SILLVERTON_20261216",
+ "listing_date": "2026-12-23",
+ "session_date": "2026-12-23",
+ "match": "symbol",
+ "symbol": "SILLVERTON",
+ "series": "EQ",
+ "isin": "INE1C2101020",
+ "open": 71.0,
+ "high": 74.7,
+ "low": 69.7,
+ "close": 73.39,
+ "prev_close": 72.0,
+ "price_band": [
+  68.0,
+  72.0
+ ],
+ "bhavcopy": "BhavCopy_NSE_CM_0_0_0_20261223_F_0000.csv.zip",
+ "bhavcopy_sha256": "87143fed8d1f0cfdc44fe97ddb7cc4d231dd5696ee14af0c7dbf75589e0a197f",
+ "recorded_at": "2026-12-23T21:29:27.842361+05:30"
+}

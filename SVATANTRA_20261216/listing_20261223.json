@@ -1,0 +1,21 @@
+{
+ "issue_id": "SVATANTRA_20261216",
+ "listing_date": "2026-12-23",
+ "session_date": "2026-12-23",
+ "match": "symbol",
+ "symbol": "SVATANTRA",
+ "series": "EQ",
+ "isin": "INE00MX01016",
+ "open": 112.0,
+ "high": 114.0,
+ "low": 111.0,
+ "close": 112.45,
+ "prev_close": 110.0,
+ "price_band": [
+  104.0,
+  110.0
+ ],
+ "bhavcopy": "BhavCopy_NSE_CM_0_0_0_20261223_F_0000.csv.zip",
+ "bhavcopy_sha256": "87143fed8d1f0cfdc44fe97ddb7cc4d231dd5696ee14af0c7dbf75589e0a197f",
+ "recorded_at": "2026-12-23T21:29:28.832490+05:30"
+}
