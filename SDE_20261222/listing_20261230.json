@@ -1,0 +1,21 @@
+{
+ "issue_id": "SDE_20261222",
+ "listing_date": "2026-12-30",
+ "session_date": "2026-12-30",
+ "match": "symbol",
+ "symbol": "SDE",
+ "series": "EQ",
+ "isin": "INE0H1W01021",
+ "open": 105.0,
+ "high": 105.09,
+ "low": 94.75,
+ "close": 97.11,
+ "prev_close": 98.0,
+ "price_band": [
+  93.0,
+  98.0
+ ],
+ "bhavcopy": "BhavCopy_NSE_CM_0_0_0_20261230_F_0000.csv.zip",
+ "bhavcopy_sha256": "0adcccc68add79b111145b5982503b0f0d672568873f3ce58b5e17f52b03f52c",
+ "recorded_at": "2026-12-30T19:30:17.376673+05:30"
+}

@@ -1,0 +1,21 @@
+{
+ "issue_id": "ANJALILAB_20261218",
+ "listing_date": "2026-12-28",
+ "session_date": "2026-12-28",
+ "match": "symbol",
+ "symbol": "ANJALILAB",
+ "series": "EQ",
+ "isin": "INE1L8901028",
+ "open": 807.4,
+ "high": 853.0,
+ "low": 807.4,
+ "close": 837.35,
+ "prev_close": 539.0,
+ "price_band": [
+  512.0,
+  539.0
+ ],
+ "bhavcopy": "BhavCopy_NSE_CM_0_0_0_20261228_F_0000.csv.zip",
+ "bhavcopy_sha256": "4af401ea877b623fc00463973581be8cee688da1ad749f93e0cff14c40514e2f",
+ "recorded_at": "2026-12-30T13:12:23.016217+05:30"
+}

@@ -1,0 +1,21 @@
+{
+ "issue_id": "SUPREET_20261222",
+ "listing_date": "2026-12-30",
+ "session_date": "2026-12-30",
+ "match": "symbol",
+ "symbol": "SUPREET",
+ "series": "EQ",
+ "isin": "INE0LDS01021",
+ "open": 153.0,
+ "high": 162.0,
+ "low": 141.03,
+ "close": 143.38,
+ "prev_close": 142.0,
+ "price_band": [
+  134.0,
+  142.0
+ ],
+ "bhavcopy": "BhavCopy_NSE_CM_0_0_0_20261230_F_0000.csv.zip",
+ "bhavcopy_sha256": "0adcccc68add79b111145b5982503b0f0d672568873f3ce58b5e17f52b03f52c",
+ "recorded_at": "2026-12-30T19:30:18.260876+05:30"
+}

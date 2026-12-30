@@ -1,0 +1,21 @@
+{
+ "issue_id": "UJINPHARMA_20261217",
+ "listing_date": "2026-12-24",
+ "session_date": "2026-12-24",
+ "match": "symbol",
+ "symbol": "UJINPHARMA",
+ "series": "EQ",
+ "isin": "INE2J9C01014",
+ "open": 166.0,
+ "high": 175.0,
+ "low": 161.25,
+ "close": 166.86,
+ "prev_close": 153.0,
+ "price_band": [
+  145.0,
+  153.0
+ ],
+ "bhavcopy": "BhavCopy_NSE_CM_0_0_0_20261224_F_0000.csv.zip",
+ "bhavcopy_sha256": "cb5b55f2e820c7fe443af3c3f79848646e390c0313200d2c43e648cb04d8ee52",
+ "recorded_at": "2026-12-28T12:01:14.353608+05:30"
+}

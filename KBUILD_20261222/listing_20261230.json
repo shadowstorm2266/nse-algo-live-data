@@ -1,0 +1,21 @@
+{
+ "issue_id": "KBUILD_20261222",
+ "listing_date": "2026-12-30",
+ "session_date": "2026-12-30",
+ "match": "symbol",
+ "symbol": "KBUILD",
+ "series": "BE",
+ "isin": "INE1L6W01015",
+ "open": 138.99,
+ "high": 138.99,
+ "low": 132.05,
+ "close": 132.21,
+ "prev_close": 136.0,
+ "price_band": [
+  129.0,
+  136.0
+ ],
+ "bhavcopy": "BhavCopy_NSE_CM_0_0_0_20261230_F_0000.csv.zip",
+ "bhavcopy_sha256": "0adcccc68add79b111145b5982503b0f0d672568873f3ce58b5e17f52b03f52c",
+ "recorded_at": "2026-12-30T19:30:16.365598+05:30"
+}
